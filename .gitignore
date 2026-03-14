@@ -1,0 +1,14 @@
+# Runtime data - Kafka & ZooKeeper
+kafka-logs/
+logs/
+zookeeper-data/
+
+# Binary JARs (large, downloadable from Apache Kafka releases)
+libs/
+
+# IDE files
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
